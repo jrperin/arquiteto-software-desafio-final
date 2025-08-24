@@ -1,0 +1,17 @@
+.
+├── dir.txt
+└── vendas_online
+    ├── dir.txt
+    ├── mvc
+    │   ├── controller
+    │   │   └── ClienteController.java
+    │   └── model
+    │       ├── dto
+    │       │   └── Cliente.java
+    │       ├── repository
+    │       │   └── ClienteRepository.java
+    │       └── service
+    │           └── ClienteService.java
+    └── VendasOnlineApplication.java
+
+7 directories, 7 files

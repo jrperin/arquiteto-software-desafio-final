@@ -1,0 +1,13 @@
+ 🌳 ./vendas_online
+  ├── 📄 VendasOnlineApplication.java       # Módulo Inicial da Aplicação
+  └── 📁 mvc                                # Pasta para deixar explicita a arquitetura do projeto
+      ├── 📁 controller                     # Controladores que administram as requisições HTTP
+      │   └── 📄 ClienteController.java     # Modulo que trata as requisições relacionadas a clientes
+      └── 📁 model                          # Pasta que contém as classes de modelo e regras de negócio
+          ├── 📁 dto                        # Pasta que contém as representaçoes das Entidades
+          │   └── 📄 Cliente.java           # Classe que representa a entidade cliente
+          ├── 📁 repository                 # Pasta que contém as interfaces de acesso ao banco de dados
+          │   └── 📄 ClienteRepository.java # Interface que define os métodos de acesso aos dados para Clientes
+          └── 📁 service                    # Pasta que contém as regras de negócio
+              └── 📄 ClienteService.java    # Classe com regras de negócios para Clientes
+
